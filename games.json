@@ -1,11 +1,10 @@
 [
-  {"repo":"Star-Count-Test-7XQ9","title":"Star Count Test 7XQ9","skill":"Counting","cover":"shelf-512.png"},
-  {"repo":"Captain-s-Count-PWA","title":"Captain’s Count","skill":"Counting","art":0},
-  {"repo":"Witchy-Words","title":"Witchy Words","skill":"Sight words","art":1},
-  {"repo":"Time-Voyage","title":"Time Voyage","skill":"History","art":2},
-  {"repo":"Elf-Workshop","title":"Elf Workshop","skill":"Memory & focus","art":3},
-  {"repo":"Deck-the-tree","title":"Deck the Tree","skill":"Patterns","art":4},
-  {"repo":"Sleigh-Sounds","title":"Sleigh Sounds","skill":"Rhymes & sounds","art":5},
-  {"repo":"Tiny-Tracks","title":"Tiny Tracks","skill":"Logic puzzles","art":6},
-  {"repo":"Drip-Drop-Choco","title":"Drip Drop Choco","skill":"Coordination","art":7}
+  { "repo": "Captain-s-Count-PWA", "title": "Captain’s Count", "skill": "Counting", "art": 0 },
+  { "repo": "Witchy-Words", "title": "Witchy Words", "skill": "Sight words", "art": 1 },
+  { "repo": "Time-Voyage", "title": "Time Voyage", "skill": "History", "art": 2 },
+  { "repo": "Elf-Workshop", "title": "Elf Workshop", "skill": "Memory & focus", "art": 3 },
+  { "repo": "Deck-the-tree", "title": "Deck the Tree", "skill": "Patterns", "art": 4 },
+  { "repo": "Sleigh-Sounds", "title": "Sleigh Sounds", "skill": "Rhymes & sounds", "art": 5 },
+  { "repo": "Tiny-Tracks", "title": "Tiny Tracks", "skill": "Logic puzzles", "art": 6 },
+  { "repo": "Drip-Drop-Choco", "title": "Drip Drop Choco", "skill": "Coordination", "art": 7 }
 ]
