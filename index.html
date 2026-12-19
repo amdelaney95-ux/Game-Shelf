@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://amdelaney95-ux.github.io; img-src 'self' https://amdelaney95-ux.github.io; frame-src 'self' https://amdelaney95-ux.github.io; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#a0e1ff">
+<title>Game Shelf</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="stylesheet" href="shelf.css">
+<script src="shelf.js" defer></script>
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21C8 18 2 14 2 8.5A5.5 5.5 0 0 1 12 5a5.5 5.5 0 0 1 10 3.5C22 14 16 18 12 21Z"/></symbol>
+<symbol id="tiles" viewBox="0 0 24 24"><rect x="2" y="2" width="8.5" height="8.5" rx="2.6"/><rect x="13.5" y="2" width="8.5" height="8.5" rx="2.6"/><rect x="2" y="13.5" width="8.5" height="8.5" rx="2.6"/><rect x="13.5" y="13.5" width="8.5" height="8.5" rx="2.6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V5q0-2 2-2h4m6 0h4q2 0 2 2v4m0 6v4q0 2-2 2h-4m-6 0H5q-2 0-2-2v-4"/></symbol>
+<symbol id="check" viewBox="0 0 28 28"><path d="M7 22a6 6 0 0 1-.8-11.9A8 8 0 0 1 21.6 10 6 6 0 0 1 21 22Z"/><path d="m10 15 3 3 5-6"/></symbol>
+<symbol id="offline" viewBox="0 0 28 28"><path d="M4 3 25 25M10 6a8 8 0 0 1 12 5 6 6 0 0 1 2 10M7 10A6 6 0 0 0 7 22h14"/></symbol>
+<symbol id="refresh" viewBox="0 0 24 24"><path d="M21 4v6h-6M3 20v-6h6M21 10A9 9 0 0 0 5 6M3 14a9 9 0 0 0 16 4"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4q0-3 3-1.5l13 8q2.5 1.5 0 3l-13 8Q6 23 6 20Z"/></symbol>
+</svg>
+<div class="sky" aria-hidden="true"></div>
+<main id="shelf">
+  <header>
+    <h1><img src="assets/pad.svg" alt="">Game Shelf</h1>
+    <nav aria-label="Game collections">
+      <button id="all" aria-pressed="true"><svg><use href="#tiles"/></svg>All games</button>
+      <button id="favs" aria-pressed="false"><svg><use href="#heart"/></svg>Favorites</button>
+    </nav>
+    <div class="tools">
+      <button class="circle" id="sync" aria-label="Check for new games" title="Check for new games"><svg class="stroke"><use href="#refresh"/></svg></button>
+      <button class="circle" id="wide" aria-label="Full screen" title="Full screen" hidden><svg class="stroke"><use href="#expand"/></svg></button>
+    </div>
+  </header>
+  <section id="games" aria-label="Games"></section>
+  <section id="empty" hidden>
+    <svg><use href="#heart"/></svg>
+    <h2>Pick your favorites</h2>
+    <p>Tap the heart on a game to save it here.</p>
+    <button id="browse" class="action">See all games</button>
+  </section>
+  <div id="boot" role="status">Finding your games…</div>
+  <div id="toast" role="status" hidden></div>
+</main>
+<template id="tile">
+  <article>
+    <button class="launch">
+      <span class="picture"></span>
+      <span class="caption"><span class="labels"><strong></strong><span class="skill"></span></span>
+        <span class="play"><svg><use href="#play"/></svg></span>
+      </span>
+    </button>
+    <button class="heart"><svg><use href="#heart"/></svg></button>
+  </article>
+</template>
+<section id="player" hidden>
+  <div class="bar"><button id="home"><svg class="stroke" viewBox="0 0 24 24"><path d="M10 5 3 12l7 7m-7-7h18"/></svg> Games</button><span id="title"></span></div>
+  <div id="stage"></div>
+  <div id="message"><p></p><button id="retry" class="action" hidden>Try again</button></div>
+</section>
+</body>
+</html>

@@ -1,0 +1,8 @@
+[
+  { "repo": "Captain-s-Count-PWA", "title": "Captain’s Count", "skill": "Counting", "art": 0 },
+  { "repo": "Witchy-Words", "title": "Witchy Words", "skill": "Sight words", "art": 1 },
+  { "repo": "Time-Voyage", "title": "Time Voyage", "skill": "History", "art": 2 },
+  { "repo": "Elf-Workshop", "title": "Elf Workshop", "skill": "Memory & focus", "art": 3 },
+  { "repo": "Deck-the-tree", "title": "Deck the Tree", "skill": "Patterns", "art": 4 },
+  { "repo": "Sleigh-Sounds", "title": "Sleigh Sounds", "skill": "Rhymes & sounds", "art": 5 }
+]
