@@ -4,5 +4,7 @@
   { "repo": "Time-Voyage", "title": "Time Voyage", "skill": "History", "art": 2 },
   { "repo": "Elf-Workshop", "title": "Elf Workshop", "skill": "Memory & focus", "art": 3 },
   { "repo": "Deck-the-tree", "title": "Deck the Tree", "skill": "Patterns", "art": 4 },
-  { "repo": "Sleigh-Sounds", "title": "Sleigh Sounds", "skill": "Rhymes & sounds", "art": 5 }
+  { "repo": "Sleigh-Sounds", "title": "Sleigh Sounds", "skill": "Rhymes & sounds", "art": 5 },
+  { "repo": "Tiny-Tracks", "title": "Tiny Tracks", "skill": "Logic puzzles", "art": 6 },
+  { "repo": "Drip-Drop-Choco", "title": "Drip Drop Choco", "skill": "Coordination", "art": 7 }
 ]
