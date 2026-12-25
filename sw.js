@@ -1,4 +1,4 @@
-const CACHE = 'game-shelf-shell-1';
+const CACHE = 'game-shelf-shell-2';
 const FILES = ['index.html','shelf.css','shelf.js','manifest.webmanifest','assets/pad.svg',
   'assets/covers.png','assets/sky.svg','assets/icon-192.png','assets/icon-512.png',
   'assets/baloo-2.woff2','assets/nunito.woff2'];

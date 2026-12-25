@@ -2,7 +2,7 @@
   "name":"Game Shelf",
   "short_name":"Game Shelf",
   "description":"Pick an adventure and play a learning game.",
-  "id":"./", "start_url":"./", "scope":"./",
+  "start_url":"./", "scope":"./",
   "display":"standalone", "orientation":"landscape",
   "theme_color":"#a0e1ff", "background_color":"#a0e1ff",
   "categories":["games","education","kids"],
